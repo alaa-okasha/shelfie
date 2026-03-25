@@ -1,5 +1,6 @@
 {
   "expo": {
+    "scheme": "shelfieapp",
     "name": "shelfie_app",
     "slug": "shelfie_app",
     "version": "1.0.0",
@@ -20,10 +21,17 @@
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
-      }
+      },
+      "package": "com.alaa04.shelfie_app"
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "a180f96f-b11e-488f-9547-d09bca43a757"
+      }
+    },
+    "plugins": ["expo-router"]
   }
 }
